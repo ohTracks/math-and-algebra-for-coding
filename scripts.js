@@ -1,8 +1,8 @@
 function day1() {
-    const number = Number(document.getElementById("dayOneInput").value); // get input value
+    const number1 = Number(document.getElementById("dayOneInput").value); // get input value
 
-    const result1 = number >= -10; // return true or false
-    const result2 = Math.abs(number); // distance to 0
+    const result1 = number1 >= -10; // return true or false
+    const result2 = Math.abs(number1); // distance to 0
     // display results
     document.getElementById("absResult1").textContent = result1;
     document.getElementById("absResult2").textContent = result2;
@@ -24,5 +24,18 @@ function dayThree() {
     let total = boxes * itemsByBoxes;
 
     document.getElementById("day3Result").textContent = total;
+}
 
+function dayFour() {
+    let number2 = Number(document.getElementById("day4Input").value);
+    let result;
+    
+    if (number2 % 2 !== 0) {
+        result = "Impar"  
+        document.getElementById("day4Result").textContent = result;
+    } else {
+        result = "Par"
+        document.getElementById("day4Result").textContent = result;
+    }
+    
 }
