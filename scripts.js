@@ -17,3 +17,12 @@ function dayTwo() {
 
     document.getElementById("day2Result").textContent = `Balance = $${balance}`
 }
+
+function dayThree() {
+    let boxes = Number(document.getElementById("boxes").value);
+    let itemsByBoxes = Number(document.getElementById("itemsByBoxes").value);
+    let total = boxes * itemsByBoxes;
+
+    document.getElementById("day3Result").textContent = total;
+
+}
