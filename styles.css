@@ -11,6 +11,7 @@ header h1 {
 body {
     display: flex;
     flex-direction: column;
+    line-height: 1.4;
 }
 section {
     margin: 10px;
